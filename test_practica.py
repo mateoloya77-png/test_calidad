@@ -48,6 +48,31 @@ def test_agregar_item_contiene_el_item():
 # Recuerda: def test_nombre_descriptivo(): + assert
 
 # Test 1:
+# ==========================================
+# MIS 2 TESTS UNITARIOS
+# ==========================================
+
+def test_dividir_numeros_posi():
+    # 1. Arrange (Preparar los datos)
+    num1 = 20
+    num2 = 4
+    
+    # 2. Act (Ejecutar la función)
+    resultado = dividir(num1, num2)
+    
+    # 3. Assert (Verificar el resultado esperado)
+    assert resultado == 5.0
+
+
+def test_agregar_item_lista_nueva():
+    # 1. Arrange (Preparar los datos)
+    fruta = "manzana"
+    
+    # 2. Act (Ejecutar la función)
+    resultado = agregar_item(fruta)
+    
+    # 3. Assert (Verificar el resultado esperado)
+    assert resultado == ["manzana"]
 
 
 # Test 2:
